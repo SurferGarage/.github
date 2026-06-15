@@ -26,24 +26,10 @@
 
 ## Ecosystem · 开源生态
 
-```mermaid
-flowchart TB
-  subgraph media["媒体 · 高信任信号"]
-    SF[Surfing Founder]
-    POD[浪前对话]
-  end
-  subgraph edu["教育 · 可 fork 教材"]
-    PB[Startup-playbook]
-    FM[failure-manual]
-  end
-  subgraph nav["导航"]
-    LP[学习路径]
-    GD[开源指南]
-  end
-  media --> edu
-  nav --> PB
-  nav --> FM
-  PB <--> FM
+```text
+媒体（高信任信号）          教育（可 fork 教材）         导航
+Surfing Founder      →    Startup-playbook      ←    学习路径
+浪前对话             →    failure-manual        ←    开源指南
 ```
 
 完整仓库列表见 [docs/REPOS.md](./docs/REPOS.md)。
