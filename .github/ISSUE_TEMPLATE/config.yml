@@ -1,0 +1,8 @@
+blank_issues: false
+contact_links:
+  - name: 浪前官网
+    url: https://www.surfergarage.com
+    about: 品牌、合作与加入浪前
+  - name: 开源指南
+    url: https://github.com/SurferGarage/.github/blob/main/docs/GUIDE.md
+    about: 贡献规范与写作标准

@@ -37,7 +37,7 @@
 ### 路径 C：成为访谈嘉宾 / 案例提供者
 
 - 你是 **16–28 岁极早期科技创业者**？
-- 填写 Issue 模板（待建）或通过微信联系主理人，说明阶段、赛道、可公开边界
+- 使用组织仓库 [访谈嘉宾推荐 Issue 模板](https://github.com/SurferGarage/.github/issues/new?template=guest_nomination.yml)
 
 ---
 

@@ -1,0 +1,39 @@
+name: 访谈嘉宾推荐
+description: 推荐 16–28 岁极早期科技创业者成为 Surfing Founder
+title: "[guest] "
+labels: ["media"]
+body:
+  - type: input
+    id: name
+    attributes:
+      label: 嘉宾称呼 / 项目名
+    validations:
+      required: true
+  - type: input
+    id: stage
+    attributes:
+      label: 阶段
+      placeholder: 例：种子轮 / 黑客松项目 / 已上线未融资
+    validations:
+      required: true
+  - type: input
+    id: track
+    attributes:
+      label: 赛道
+      placeholder: 例：AI 应用 / 具身 / 硬科技 / 出海
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: 为什么值得被浪前记录？
+      description: 创新点、真实进展、可核对样本（链接、数据）
+    validations:
+      required: true
+  - type: input
+    id: contact
+    attributes:
+      label: 联系方式（仅 maintainer 可见处理）
+      description: 微信 / 邮箱 — 勿在公开评论重复敏感信息
+    validations:
+      required: true

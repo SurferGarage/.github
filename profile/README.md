@@ -17,11 +17,37 @@
 
 [![Learning Path](https://img.shields.io/badge/导航-学习路径-0369A1?style=for-the-badge&logo=map&logoColor=white)](https://github.com/SurferGarage/.github/blob/main/docs/LEARNING_PATH.md)
 [![Guide](https://img.shields.io/badge/共建-开源指南-0F172A?style=for-the-badge&logo=github&logoColor=white)](https://github.com/SurferGarage/.github/blob/main/docs/GUIDE.md)
-[![Website](https://img.shields.io/badge/官网-surfergarage--www-334155?style=for-the-badge&logo=github&logoColor=white)](https://github.com/SurferGarage/surfergarage-www)
+[![Website](https://img.shields.io/badge/官网-surfergarage.com-334155?style=for-the-badge&logo=globe&logoColor=white)](https://www.surfergarage.com)
+[![Website Repo](https://img.shields.io/badge/源码-surfergarage--www-475569?style=for-the-badge&logo=github&logoColor=white)](https://github.com/SurferGarage/surfergarage-www)
 
 </div>
 
 ---
+
+## Ecosystem · 开源生态
+
+```mermaid
+flowchart TB
+  subgraph media["媒体 · 高信任信号"]
+    SF[Surfing Founder]
+    POD[浪前对话]
+  end
+  subgraph edu["教育 · 可 fork 教材"]
+    PB[Startup-playbook]
+    FM[failure-manual]
+  end
+  subgraph nav["导航"]
+    LP[学习路径]
+    GD[开源指南]
+  end
+  media --> edu
+  nav --> PB
+  nav --> FM
+  PB <--> FM
+```
+
+完整仓库列表见 [docs/REPOS.md](./docs/REPOS.md)。
+
 
 ## Who we are
 
@@ -41,7 +67,7 @@
 | **完全小白** — 对创业好奇，不知道从哪学 | [学习路径](./docs/LEARNING_PATH.md) → [Startup Playbook](https://github.com/SurferGarage/Startup-playbook) 第 01 章 |
 | **校园 builder** — 有 idea，想一周内做出 MVP | [Idea → MVP](https://github.com/SurferGarage/Startup-playbook/blob/main/docs/01_Idea_to_MVP.md) · [工具箱](https://github.com/SurferGarage/Startup-playbook/tree/main/toolkit) |
 | **正在创业** — 需要避坑、复盘、同伴 | [失败手册](https://github.com/SurferGarage/failure-manual) · [悬赏共建](https://github.com/SurferGarage/Startup-playbook/blob/main/docs/BOUNTY_BOARD.md) |
-| **想被记录** — 极早期 founder，需要第一篇深度内容 | 公众号 / 视频号 **浪前 SurferGarage** · 投稿见 [贡献指南](./docs/GUIDE.md) |
+| **想被记录** — 极早期 founder，需要第一篇深度内容 | 公众号 / 视频号 **浪前 SurferGarage** · [嘉宾推荐](https://github.com/SurferGarage/.github/issues/new?template=guest_nomination.yml) |
 | **想参与共建** — 写教程、整理访谈、提 PR | [GUIDE](./docs/GUIDE.md) · [How to Contribute](https://github.com/SurferGarage/Startup-playbook/blob/main/HOW_TO_CONTRIBUTE.md) |
 
 ---
@@ -91,7 +117,7 @@ AI 时代超级个体与黑客增长 **开源创业指南**。
 
 ### 🌐 [surfergarage-www](https://github.com/SurferGarage/surfergarage-www)
 
-浪前官网与品牌展示。视觉规范见仓库 `brand/`。
+浪前官网 · [surfergarage.com](https://www.surfergarage.com)。视觉规范见 `design/brand/`。
 
 </td>
 </tr>
@@ -125,7 +151,8 @@ AI 时代超级个体与黑客增长 **开源创业指南**。
 
 | | |
 |---|---|
-| **微信** | 浪前社群（入群请备注：GitHub + 你想贡献的方向） |
+| **微信** | 浪前社群（入群请备注：GitHub + 贡献方向） |
+| **官网** | [surfergarage.com](https://www.surfergarage.com) |
 | **公众号** | 浪前 SurferGarage |
 | **共建者** | [FranklinNexus](https://github.com/FranklinNexus) · 徐逸翔 |
 
