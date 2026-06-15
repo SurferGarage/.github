@@ -8,12 +8,16 @@
 
 <sub>高信任科技媒体 · 小白创业开源课 · Builder 共同体</sub>
 
+<br/><br/>
+
+[![Playbook](https://img.shields.io/badge/开源教程-Startup_Playbook-0284C7?style=for-the-badge&logo=gitbook&logoColor=white)](https://github.com/SurferGarage/Startup-playbook)
+[![Failure Manual](https://img.shields.io/badge/沉淀资料-失败手册-0F172A?style=for-the-badge&logo=bookstack&logoColor=white)](https://github.com/SurferGarage/failure-manual)
+
 <br/>
 
-[![Playbook](https://img.shields.io/badge/开源教程-Startup_Playbook-0EA5E9?style=for-the-badge&logo=gitbook&logoColor=white)](https://github.com/SurferGarage/Startup-playbook)
-[![Failure Manual](https://img.shields.io/badge/沉淀资料-失败手册-111827?style=for-the-badge&logo=openjdk&logoColor=white)](https://github.com/SurferGarage/failure-manual)
-[![Site](https://img.shields.io/badge/官网-surfergarage-www-F4F4F5?style=for-the-badge&logo=vercel&logoColor=111827)](https://github.com/SurferGarage/surfergarage-www)
-[![Docs](https://img.shields.io/badge/导航-学习路径-111827?style=for-the-badge&logo=readthedocs&logoColor=white)](https://github.com/SurferGarage/.github/tree/main/docs)
+[![Learning Path](https://img.shields.io/badge/导航-学习路径-0369A1?style=for-the-badge&logo=map&logoColor=white)](https://github.com/SurferGarage/.github/blob/main/docs/LEARNING_PATH.md)
+[![Guide](https://img.shields.io/badge/共建-开源指南-0F172A?style=for-the-badge&logo=github&logoColor=white)](https://github.com/SurferGarage/.github/blob/main/docs/GUIDE.md)
+[![Website](https://img.shields.io/badge/官网-surfergarage--www-334155?style=for-the-badge&logo=github&logoColor=white)](https://github.com/SurferGarage/surfergarage-www)
 
 </div>
 
